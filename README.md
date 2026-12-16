@@ -159,6 +159,6 @@ MarketPlace/
 ## Author
 
 - **Majboul Hok Payel**
-- **Majboulhokpayel10@gmail**
+- **Majboulhokpayel10@gmail.com**
 - **Department of CSE**
 - **University of Brahmanbaria**
