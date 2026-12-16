@@ -1,7 +1,8 @@
 # Market Place — Night Bazaar
 
 <p align="center">
-  <img src="docs/images/marketplace-logo.png" alt="Market Place Night Bazaar logo" width="360">
+  <img width="512" height="512" alt="supermarket" src="https://github.com/user-attachments/assets/aa1cffdd-8c4c-45a7-8c6c-1c26670e3a83" />
+
 </p>
 
 <p align="center"><strong>A small Firebase marketplace for giving useful things a second light.</strong></p>
@@ -53,15 +54,15 @@ The interface uses an original **Night Bazaar** direction: midnight-plum storefr
 
 | Sign in | Seller registration | Browse the bazaar |
 |---|---|---|
-| <img src="docs/images/login.png" alt="Night Bazaar sign in" width="190"> | <img src="docs/images/register.png" alt="Night Bazaar seller registration" width="190"> | <img src="docs/images/feed.png" alt="Night Bazaar browse feed" width="190"> |
+| <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/6bcf4073-67fe-4b4e-b00f-23446d1e4d80" />| <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/fcea0d7d-1201-41ed-b58f-f40320d5c408" />| <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/0810a7d3-acc4-4256-9299-0cdca40964d8" />|
 
 | Saved finds | Set up a stall | My stall |
 |---|---|---|
-| <img src="docs/images/favorites.png" alt="Saved finds screen" width="190"> | <img src="docs/images/create_listing.png" alt="Set up a stall screen" width="190"> | <img src="docs/images/my_listings.png" alt="My stall editor" width="190"> |
+| <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/e4763136-396c-41a9-8113-43da78048392" /> |<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/a78ab012-f328-4884-b2ed-253d028eeb87" />|<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/25718c0b-1433-48f2-95b0-395cc97c7915" />|
 
 | Account security |
 |---|
-| <img src="docs/images/change_password.png" alt="Account security screen" width="190"> |
+| <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/58fdec09-504c-4854-b54d-e40366970fca" />|
 
 See [`docs/UI_DESIGN.md`](docs/UI_DESIGN.md) for the visual-system implementation notes.
 
@@ -154,3 +155,9 @@ MarketPlace/
 - Firebase Authentication
 - Cloud Firestore and Firestore Security Rules
 - Android API 24+ · compile/target SDK 35 · Java/Kotlin JVM target 17
+
+## Author
+Majboul Hok Payel
+Majboulhokpayel10@gmail
+Department of CSE
+University of Brahmanbaria
