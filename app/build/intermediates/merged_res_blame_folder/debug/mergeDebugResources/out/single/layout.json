@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/fragment_favorites.xml",
+        "source": "com.marketplace.app-main-61:/layout/fragment_favorites.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/fragment_my_listings.xml",
+        "source": "com.marketplace.app-main-61:/layout/fragment_my_listings.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/fragment_feed.xml",
+        "source": "com.marketplace.app-main-61:/layout/fragment_feed.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/nav_header.xml",
+        "source": "com.marketplace.app-main-61:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/fragment_register.xml",
+        "source": "com.marketplace.app-main-61:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/activity_main.xml",
+        "source": "com.marketplace.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/fragment_create_listing.xml",
+        "source": "com.marketplace.app-main-61:/layout/fragment_create_listing.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/fragment_login.xml",
+        "source": "com.marketplace.app-main-61:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/fragment_change_password.xml",
+        "source": "com.marketplace.app-main-61:/layout/fragment_change_password.xml"
+    },
+    {
+        "merged": "com.marketplace.app-mergeDebugResources-58:/layout/item_listing.xml",
+        "source": "com.marketplace.app-main-61:/layout/item_listing.xml"
+    }
+]

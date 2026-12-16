@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/drawer_group" android:checkableBehavior="single">
+        <item android:id="@+id/feedFragment" android:icon="@android:drawable/ic_menu_view" android:title="Browse the bazaar" />
+        <item android:id="@+id/createListingFragment" android:icon="@android:drawable/ic_input_add" android:title="Set up a stall" />
+        <item android:id="@+id/favoritesFragment" android:icon="@android:drawable/btn_star_big_on" android:title="Saved finds" />
+        <item android:id="@+id/myListingsFragment" android:icon="@android:drawable/ic_menu_edit" android:title="My stall" />
+        <item android:id="@+id/changePasswordFragment" android:icon="@android:drawable/ic_lock_lock" android:title="Keep account secure" />
+    </group>
+    <item android:id="@+id/logout" android:icon="@android:drawable/ic_lock_power_off" android:title="Leave the bazaar" />
+</menu>

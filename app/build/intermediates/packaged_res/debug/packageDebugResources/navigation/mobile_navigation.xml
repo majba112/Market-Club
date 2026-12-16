@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/loginFragment">
+
+    <fragment android:id="@+id/loginFragment" android:name="com.marketplace.app.ui.LoginFragment" android:label="Welcome">
+        <action android:id="@+id/action_loginFragment_to_registerFragment" app:destination="@id/registerFragment" />
+    </fragment>
+    <fragment android:id="@+id/registerFragment" android:name="com.marketplace.app.ui.RegisterFragment" android:label="Join the bazaar" />
+    <fragment android:id="@+id/feedFragment" android:name="com.marketplace.app.ui.FeedFragment" android:label="Night Bazaar" />
+    <fragment android:id="@+id/createListingFragment" android:name="com.marketplace.app.ui.CreateListingFragment" android:label="Set up a stall" />
+    <fragment android:id="@+id/favoritesFragment" android:name="com.marketplace.app.ui.FavoritesFragment" android:label="Saved finds" />
+    <fragment android:id="@+id/myListingsFragment" android:name="com.marketplace.app.ui.MyListingsFragment" android:label="My stall" />
+    <fragment android:id="@+id/changePasswordFragment" android:name="com.marketplace.app.ui.ChangePasswordFragment" android:label="Account security" />
+</navigation>

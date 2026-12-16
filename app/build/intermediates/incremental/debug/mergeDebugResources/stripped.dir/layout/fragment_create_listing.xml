@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bazaar_paper"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_section_chip"
+            android:text="YOUR LITTLE STALL"
+            android:textColor="@color/bazaar_ink"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Put something good in the light."
+            android:textColor="@color/bazaar_ink"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="One clear photo and a few honest details are enough."
+            android:textColor="@color/bazaar_smoke"
+            android:textSize="14sp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="210dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_photo_placeholder">
+            <ImageView
+                android:id="@+id/photo_preview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Listing photo preview"
+                android:padding="2dp"
+                android:scaleType="centerCrop"
+                android:src="@android:drawable/ic_menu_gallery" />
+            <TextView
+                android:id="@+id/photo_hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_margin="12dp"
+                android:background="@drawable/bg_notice"
+                android:text="One product photo is required"
+                android:textColor="@color/bazaar_ink"
+                android:textSize="12sp" />
+        </FrameLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/choose_photo_button"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:text="Choose product photo"
+            android:textColor="@color/bazaar_indigo"
+            android:textStyle="bold"
+            app:backgroundTint="@color/bazaar_surface"
+            app:cornerRadius="14dp"
+            app:strokeColor="@color/bazaar_indigo"
+            app:strokeWidth="1dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/listing_name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="What are you selling?"
+            app:boxBackgroundColor="@color/bazaar_surface"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/bazaar_indigo"
+            app:hintTextColor="@color/bazaar_indigo">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/bazaar_ink" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/listing_category_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Category · e.g. Books, Home, Electronics"
+            app:boxBackgroundColor="@color/bazaar_surface"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/bazaar_indigo"
+            app:hintTextColor="@color/bazaar_indigo">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/bazaar_ink" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/price_input"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Price (BDT)"
+                app:boxBackgroundColor="@color/bazaar_surface"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="@color/bazaar_indigo"
+                app:hintTextColor="@color/bazaar_indigo">
+                <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:textColor="@color/bazaar_ink" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <Space android:layout_width="12dp" android:layout_height="1dp" />
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/location_input"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Area / pickup"
+                app:boxBackgroundColor="@color/bazaar_surface"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="@color/bazaar_indigo"
+                app:hintTextColor="@color/bazaar_indigo">
+                <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/bazaar_ink" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/description_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Describe the condition, size, or details"
+            app:boxBackgroundColor="@color/bazaar_surface"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/bazaar_indigo"
+            app:hintTextColor="@color/bazaar_indigo">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:inputType="textMultiLine" android:minLines="4" android:textColor="@color/bazaar_ink" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_notice"
+            android:textColor="@color/bazaar_error"
+            android:textSize="14sp"
+            android:visibility="gone" />
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="14dp"
+            android:indeterminateTint="@color/bazaar_amber"
+            android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/publish_button"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="10dp"
+            android:text="Light up my listing"
+            android:textColor="@color/bazaar_ink"
+            android:textStyle="bold"
+            app:backgroundTint="@color/bazaar_amber"
+            app:cornerRadius="16dp" />
+    </LinearLayout>
+</ScrollView>

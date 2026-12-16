@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bazaar_paper"
+    android:orientation="vertical"
+    android:paddingTop="18dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:text="My stall"
+        android:textColor="@color/bazaar_ink"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="20dp"
+        android:text="Keep your goods current and easy to find."
+        android:textColor="@color/bazaar_smoke"
+        android:textSize="14sp" />
+
+    <ScrollView
+        android:id="@+id/editor_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+        <LinearLayout
+            android:id="@+id/edit_panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_edit_panel"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TEND TO THIS LISTING" android:textColor="@color/bazaar_amber_deep" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="Refresh the details" android:textColor="@color/bazaar_ink" android:textSize="21sp" android:textStyle="bold" />
+
+            <FrameLayout android:layout_width="match_parent" android:layout_height="154dp" android:layout_marginTop="14dp" android:background="@drawable/bg_photo_placeholder">
+                <ImageView android:id="@+id/edit_photo_preview" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="Listing photo preview" android:scaleType="centerCrop" />
+                <TextView android:id="@+id/edit_photo_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_margin="10dp" android:background="@drawable/bg_notice" android:textColor="@color/bazaar_ink" android:textSize="12sp" />
+            </FrameLayout>
+            <com.google.android.material.button.MaterialButton android:id="@+id/change_photo_button" android:layout_width="wrap_content" android:layout_height="42dp" android:layout_gravity="center_horizontal" android:layout_marginTop="8dp" android:text="Replace photo" android:textColor="@color/bazaar_indigo" app:backgroundTint="@color/bazaar_surface" app:cornerRadius="12dp" app:strokeColor="@color/bazaar_indigo" app:strokeWidth="1dp" />
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/edit_name_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Listing name" app:boxBackgroundColor="@color/bazaar_surface" app:boxBackgroundMode="outline" app:boxStrokeColor="@color/bazaar_indigo" app:hintTextColor="@color/bazaar_indigo">
+                <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/bazaar_ink" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/edit_category_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Category" app:boxBackgroundColor="@color/bazaar_surface" app:boxBackgroundMode="outline" app:boxStrokeColor="@color/bazaar_indigo" app:hintTextColor="@color/bazaar_indigo">
+                <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/bazaar_ink" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:baselineAligned="false" android:orientation="horizontal">
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/edit_price_input" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Price (BDT)" app:boxBackgroundColor="@color/bazaar_surface" app:boxBackgroundMode="outline" app:boxStrokeColor="@color/bazaar_indigo" app:hintTextColor="@color/bazaar_indigo">
+                    <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:textColor="@color/bazaar_ink" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <Space android:layout_width="10dp" android:layout_height="1dp" />
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/edit_location_input" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Area / pickup" app:boxBackgroundColor="@color/bazaar_surface" app:boxBackgroundMode="outline" app:boxStrokeColor="@color/bazaar_indigo" app:hintTextColor="@color/bazaar_indigo">
+                    <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/bazaar_ink" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/edit_description_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Description" app:boxBackgroundColor="@color/bazaar_surface" app:boxBackgroundMode="outline" app:boxStrokeColor="@color/bazaar_indigo" app:hintTextColor="@color/bazaar_indigo">
+                <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:inputType="textMultiLine" android:minLines="3" android:textColor="@color/bazaar_ink" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView android:id="@+id/edit_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_notice" android:textColor="@color/bazaar_error" android:textSize="14sp" android:visibility="gone" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/delete_button" android:layout_width="wrap_content" android:layout_height="46dp" android:text="Remove" android:textColor="@color/bazaar_error" app:backgroundTint="@color/bazaar_surface" app:cornerRadius="13dp" app:strokeColor="@color/bazaar_rose" app:strokeWidth="1dp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/cancel_edit_button" android:layout_width="0dp" android:layout_height="46dp" android:layout_marginStart="6dp" android:layout_weight="1" android:text="Cancel" android:textColor="@color/bazaar_indigo" app:backgroundTint="@color/bazaar_surface" app:cornerRadius="13dp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/save_button" android:layout_width="0dp" android:layout_height="46dp" android:layout_marginStart="6dp" android:layout_weight="1" android:text="Save" android:textColor="@color/bazaar_ink" app:backgroundTint="@color/bazaar_amber" app:cornerRadius="13dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView android:id="@+id/error_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_marginTop="10dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_notice" android:textColor="@color/bazaar_error" android:textSize="14sp" android:visibility="gone" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/listings_list" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingStart="20dp" android:paddingTop="14dp" android:paddingEnd="20dp" android:paddingBottom="24dp" />
+        <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:indeterminateTint="@color/bazaar_amber" android:visibility="gone" />
+        <TextView android:id="@+id/empty_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center" android:gravity="center" android:padding="32dp" android:text="Nothing is at your stall yet. Add your first listing." android:textColor="@color/bazaar_smoke" android:textSize="15sp" android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

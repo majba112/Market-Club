@@ -1,0 +1,86 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+
+    match /users/{userId} {
+      allow read: if signedIn() && request.auth.uid == userId;
+      allow create: if signedIn() && request.auth.uid == userId
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.username is string
+                    && request.resource.data.usernameLowercase is string;
+      allow update: if signedIn() && request.auth.uid == userId
+                    && request.resource.data.uid == resource.data.uid
+                    && request.resource.data.username == resource.data.username
+                    && request.resource.data.usernameLowercase == resource.data.usernameLowercase;
+      allow delete: if false;
+    }
+
+    // A lowercase seller-name reservation prevents duplicates.
+    match /usernames/{username} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn()
+                    && !exists(/databases/$(database)/documents/usernames/$(username))
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.username == username;
+      allow update, delete: if false;
+    }
+
+    match /listings/{listingId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.username is string
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() >= 2
+                    && request.resource.data.name.size() <= 70
+                    && request.resource.data.category is string
+                    && request.resource.data.category.size() >= 2
+                    && request.resource.data.category.size() <= 30
+                    && request.resource.data.price is int
+                    && request.resource.data.price >= 1
+                    && request.resource.data.price <= 5000000
+                    && request.resource.data.location is string
+                    && request.resource.data.location.size() >= 2
+                    && request.resource.data.location.size() <= 60
+                    && request.resource.data.description is string
+                    && request.resource.data.description.size() >= 10
+                    && request.resource.data.description.size() <= 1024
+                    && request.resource.data.photoBase64 is string
+                    && request.resource.data.photoBase64.size() <= 500000;
+      allow update: if signedIn()
+                    && resource.data.uid == request.auth.uid
+                    && request.resource.data.uid == resource.data.uid
+                    && request.resource.data.username == resource.data.username
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() >= 2
+                    && request.resource.data.name.size() <= 70
+                    && request.resource.data.category is string
+                    && request.resource.data.category.size() >= 2
+                    && request.resource.data.category.size() <= 30
+                    && request.resource.data.price is int
+                    && request.resource.data.price >= 1
+                    && request.resource.data.price <= 5000000
+                    && request.resource.data.location is string
+                    && request.resource.data.location.size() >= 2
+                    && request.resource.data.location.size() <= 60
+                    && request.resource.data.description is string
+                    && request.resource.data.description.size() >= 10
+                    && request.resource.data.description.size() <= 1024
+                    && request.resource.data.photoBase64 is string
+                    && request.resource.data.photoBase64.size() <= 500000;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+
+    match /favorites/{favoriteId} {
+      allow get, list: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create: if signedIn()
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.listingId is string
+                    && exists(/databases/$(database)/documents/listings/$(request.resource.data.listingId));
+      allow update: if false;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+  }
+}

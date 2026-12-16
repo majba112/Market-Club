@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MarketPlace" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/bazaar_indigo</item>
+        <item name="colorSecondary">@color/bazaar_amber</item>
+        <item name="colorTertiary">@color/bazaar_rose</item>
+        <item name="android:colorAccent">@color/bazaar_amber</item>
+        <item name="android:windowBackground">@color/bazaar_paper</item>
+        <item name="android:navigationBarColor">@color/bazaar_paper</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

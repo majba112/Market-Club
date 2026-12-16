@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bazaar_amber">#F2B84B</color>
+    <color name="bazaar_amber_deep">#CB7A28</color>
+    <color name="bazaar_error">#A23E48</color>
+    <color name="bazaar_indigo">#514483</color>
+    <color name="bazaar_ink">#2B2738</color>
+    <color name="bazaar_lilac">#E9E3F5</color>
+    <color name="bazaar_line">#E2D7C6</color>
+    <color name="bazaar_midnight">#1D1730</color>
+    <color name="bazaar_midnight_deep">#120D22</color>
+    <color name="bazaar_mint">#86C8B1</color>
+    <color name="bazaar_on_dark">#FFFDF8</color>
+    <color name="bazaar_paper">#FFFBF2</color>
+    <color name="bazaar_rose">#E4A2A5</color>
+    <color name="bazaar_smoke">#706A77</color>
+    <color name="bazaar_surface">#FFFDF8</color>
+    <string name="app_name">Market Place</string>
+    <string name="by_seller_on_date">%1$s · listed %2$s</string>
+    <string name="email">Email address</string>
+    <string name="gcm_defaultSenderId" translatable="false">931374533448</string>
+    <string name="google_api_key" translatable="false">AIzaSyAjzhsGecQ79q_BhAYVk9fa9lc7R7KG4pY</string>
+    <string name="google_app_id" translatable="false">1:931374533448:android:1fce3fea43b7bb0113017d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAjzhsGecQ79q_BhAYVk9fa9lc7R7KG4pY</string>
+    <string name="google_storage_bucket" translatable="false">market-place-984f9.firebasestorage.app</string>
+    <string name="just_now">just now</string>
+    <string name="price_format">৳%1$d</string>
+    <string name="project_id" translatable="false">market-place-984f9</string>
+    <string name="request_failed">Request failed. Please try again.</string>
+    <string name="reset_email_description">Enter your email and we will send a password-reset link.</string>
+    <string name="reset_email_sent">Reset email sent. Please check your inbox.</string>
+    <string name="send">Send</string>
+    <string name="send_reset_email">Send reset email</string>
+    <string name="valid_email_required">Enter a valid email address.</string>
+    <style name="Theme.MarketPlace" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/bazaar_indigo</item>
+        <item name="colorSecondary">@color/bazaar_amber</item>
+        <item name="colorTertiary">@color/bazaar_rose</item>
+        <item name="android:colorAccent">@color/bazaar_amber</item>
+        <item name="android:windowBackground">@color/bazaar_paper</item>
+        <item name="android:navigationBarColor">@color/bazaar_paper</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

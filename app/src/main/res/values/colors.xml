@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bazaar_midnight">#1D1730</color>
+    <color name="bazaar_midnight_deep">#120D22</color>
+    <color name="bazaar_indigo">#514483</color>
+    <color name="bazaar_amber">#F2B84B</color>
+    <color name="bazaar_amber_deep">#CB7A28</color>
+    <color name="bazaar_lilac">#E9E3F5</color>
+    <color name="bazaar_rose">#E4A2A5</color>
+    <color name="bazaar_paper">#FFFBF2</color>
+    <color name="bazaar_surface">#FFFDF8</color>
+    <color name="bazaar_ink">#2B2738</color>
+    <color name="bazaar_smoke">#706A77</color>
+    <color name="bazaar_line">#E2D7C6</color>
+    <color name="bazaar_mint">#86C8B1</color>
+    <color name="bazaar_error">#A23E48</color>
+    <color name="bazaar_on_dark">#FFFDF8</color>
+</resources>

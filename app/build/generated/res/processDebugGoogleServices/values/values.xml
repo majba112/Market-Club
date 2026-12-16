@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">931374533448</string>
+    <string name="google_api_key" translatable="false">AIzaSyAjzhsGecQ79q_BhAYVk9fa9lc7R7KG4pY</string>
+    <string name="google_app_id" translatable="false">1:931374533448:android:1fce3fea43b7bb0113017d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAjzhsGecQ79q_BhAYVk9fa9lc7R7KG4pY</string>
+    <string name="google_storage_bucket" translatable="false">market-place-984f9.firebasestorage.app</string>
+    <string name="project_id" translatable="false">market-place-984f9</string>
+</resources>

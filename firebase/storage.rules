@@ -1,0 +1,8 @@
+// Cloud Storage is intentionally not used in this Spark-plan edition.
+// Listing photos are compressed into small data URIs for this classroom-scale demo.
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}
