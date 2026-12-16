@@ -5,7 +5,7 @@
 
 </p>
 
-<p align="center"><strong>A small Firebase marketplace for giving useful things a second light.</strong></p>
+<p align="center"><strong>A Firebase marketplace for giving useful things a second light.</strong></p>
 
 ## Overview
 
@@ -157,7 +157,7 @@ MarketPlace/
 - Android API 24+ · compile/target SDK 35 · Java/Kotlin JVM target 17
 
 ## Author
-Majboul Hok Payel
-Majboulhokpayel10@gmail
-Department of CSE
-University of Brahmanbaria
+**Majboul Hok Payel**
+**Majboulhokpayel10@gmail**
+**Department of CSE**
+**University of Brahmanbaria**
